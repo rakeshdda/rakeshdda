@@ -6,7 +6,7 @@ I'm an Electrical and Electronics Engineering student at Panjab University, focu
 
 ### 📄 My Resume
 
-[View My Resume](https://drive.google.com/file/d/1Ha7mMJQzO3-X7YA1ZneAgs_Uv8CrXnKh/view?usp=sharing)
+[My Resume](https://drive.google.com/file/d/1Ha7mMJQzO3-X7YA1ZneAgs_Uv8CrXnKh/view)
 
 ###  My Projects
 
@@ -42,5 +42,5 @@ A ticket-booking platform where two people can't book the same seat.
 
 ### 🤝 Connect With Me
 
-- **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [LinkedIn](YOUR_LINKEDIN_URL)
 - **Email:** [rakeshdda1@gmail.com](mailto:rakeshdda1@gmail.com)
