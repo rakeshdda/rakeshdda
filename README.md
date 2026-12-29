@@ -42,5 +42,5 @@ A ticket-booking platform where two people can't book the same seat.
 
 ### 🤝 Connect With Me
 
-- **LinkedIn:** [LinkedIn](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/rakeshdda/)
 - **Email:** [rakeshdda1@gmail.com](mailto:rakeshdda1@gmail.com)
