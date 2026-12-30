@@ -28,12 +28,6 @@ A ticket-booking platform where two people can't book the same seat.
 **Data:** PostgreSQL, Redis
 **Concepts:** concurrency control, idempotency, transactions, rate limiting, DSA, DBMS, OS
 **Tools:** Git, GitHub, Postman
-
-### currently
-
-- Improving my backend engineering skills
-- Building and improving **[EventHunt](https://eventhunt.tech)**, an event ticket booking platform
-- Exploring database transactions, concurrency, and Redis-based systems
   
 ### A Little More About Me
 
